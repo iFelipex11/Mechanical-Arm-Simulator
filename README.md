@@ -63,7 +63,7 @@ Pry_Final/
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/Pry_Final.git
+https://github.com/iFelipex11/Mechanical-Arm-Simulator.git
 cd Pry_Final
 ```
 
