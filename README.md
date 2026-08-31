@@ -64,7 +64,7 @@ Pry_Final/
 
 ```bash
 https://github.com/iFelipex11/Mechanical-Arm-Simulator.git
-cd Pry_Final
+cd Mechanical-Arm-Simulator
 ```
 
 2. **Install JavaFX**
